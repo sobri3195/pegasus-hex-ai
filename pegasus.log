@@ -1,0 +1,7 @@
+2026-01-31 11:57:32,799 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8888
+ * Running on http://192.168.0.115:8888
+2026-01-31 11:57:32,800 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-01-31 11:58:21,740 - werkzeug - INFO - 127.0.0.1 - - [31/Jan/2026 11:58:21] "GET /health HTTP/1.1" 200 -
+2026-01-31 11:58:35,755 - werkzeug - INFO - 127.0.0.1 - - [31/Jan/2026 11:58:35] "GET /health HTTP/1.1" 200 -

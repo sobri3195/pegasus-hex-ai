@@ -1,0 +1,433 @@
+﻿.\pegasus-env\Scripts\python.
+exe : --- Logging error ---
+At line:1 char:1
++ .\pegasus-env\Scripts\pytho
+n.exe pegasus_server.py 2>&1 
+| Out-File -F ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo           
+   : NotSpecified: (--- Log  
+  ging error ---:String) [   
+ ], RemoteException
+    + FullyQualifiedErrorId  
+   : NativeCommandError
+ 
+Traceback (most recent call 
+last):
+  File "C:\Users\Thinkpad X28
+0\AppData\Local\Python\python
+core-3.14-64\Lib\logging\__in
+it__.py", line 1154, in emit
+    stream.write(msg + 
+self.terminator)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^
+^^^^^^^^^^
+  File "C:\Users\Thinkpad X28
+0\AppData\Local\Python\python
+core-3.14-64\Lib\encodings\cp
+1252.py", line 19, in encode
+    return codecs.charmap_enc
+ode(input,self.errors,encodin
+g_table)[0]
+           ~~~~~~~~~~~~~~~~~~
+~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^
+UnicodeEncodeError: 
+'charmap' codec can't encode 
+character '\U0001f527' in 
+position 44: character maps 
+to <undefined>
+Call stack:
+Traceback (most recent call 
+last):
+  File "C:\Users\Thinkpad X28
+0\Desktop\Sobri\hexstrike-ai\
+pegasus_server.py", line 
+5744, in <module>
+    env_manager = 
+PythonEnvironmentManager()
+  File "C:\Users\Thinkpad X28
+0\Desktop\Sobri\hexstrike-ai\
+pegasus_server.py", line 
+5710, in __init__
+    self.base_dir.mkdir(exist
+_ok=True)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^
+^^^^^^^^^
+  File "C:\Users\Thinkpad X28
+0\AppData\Local\Python\python
+core-3.14-64\Lib\pathlib\__in
+it__.py", line 1011, in mkdir
+    os.mkdir(self, mode)
+    ~~~~~~~~^^^^^^^^^^^^
+FileNotFoundError: [WinError 
+3] The system cannot find 
+the path specified: 
+'\\tmp\\pegasus_envs'
+  File "C:\Users\Thinkpad X28
+0\AppData\Local\Python\python
+core-3.14-64\Lib\threading.py
+", line 1044, in _bootstrap
+    self._bootstrap_inner()
+  File "C:\Users\Thinkpad X28
+0\AppData\Local\Python\python
+core-3.14-64\Lib\threading.py
+", line 1082, in 
+_bootstrap_inner
+    
+self._context.run(self.run)
+  File "C:\Users\Thinkpad X28
+0\AppData\Local\Python\python
+core-3.14-64\Lib\threading.py
+", line 1024, in run
+    
+self._target(*self._args, 
+**self._kwargs)
+  File "C:\Users\Thinkpad X28
+0\Desktop\Sobri\hexstrike-ai\
+pegasus_server.py", line 
+4934, in _worker_thread
+    logger.info(f"\U0001f527 
+Process pool worker 
+{worker_id} started")
+Message: '\U0001f527 Process 
+pool worker 0 started'
+Arguments: ()
+--- Logging error ---
+--- Logging error ---
+Traceback (most recent call 
+last):
+Traceback (most recent call 
+last):
+  File "C:\Users\Thinkpad X28
+0\AppData\Local\Python\python
+core-3.14-64\Lib\logging\__in
+it__.py", line 1154, in emit
+    stream.write(msg + 
+self.terminator)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^
+^^^^^^^^^^
+  File "C:\Users\Thinkpad X28
+0\AppData\Local\Python\python
+core-3.14-64\Lib\encodings\cp
+1252.py", line 19, in encode
+    return codecs.charmap_enc
+ode(input,self.errors,encodin
+g_table)[0]
+           ~~~~~~~~~~~~~~~~~~
+~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^
+  File "C:\Users\Thinkpad X28
+0\AppData\Local\Python\python
+core-3.14-64\Lib\logging\__in
+it__.py", line 1154, in emit
+    stream.write(msg + 
+self.terminator)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^
+^^^^^^^^^^
+  File "C:\Users\Thinkpad X28
+0\AppData\Local\Python\python
+core-3.14-64\Lib\encodings\cp
+1252.py", line 19, in encode
+    return codecs.charmap_enc
+ode(input,self.errors,encodin
+g_table)[0]
+           ~~~~~~~~~~~~~~~~~~
+~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^
+UnicodeEncodeError: 
+'charmap' codec can't encode 
+character '\U0001f527' in 
+position 44: character maps 
+to <undefined>
+UnicodeEncodeError: 
+'charmap' codec can't encode 
+character '\U0001f527' in 
+position 44: character maps 
+to <undefined>
+Call stack:
+Call stack:
+  File "C:\Users\Thinkpad X28
+0\AppData\Local\Python\python
+core-3.14-64\Lib\threading.py
+", line 1044, in _bootstrap
+    self._bootstrap_inner()
+  File "C:\Users\Thinkpad X28
+0\AppData\Local\Python\python
+core-3.14-64\Lib\threading.py
+", line 1082, in 
+_bootstrap_inner
+    
+self._context.run(self.run)
+  File "C:\Users\Thinkpad X28
+0\AppData\Local\Python\python
+core-3.14-64\Lib\threading.py
+", line 1024, in run
+    
+self._target(*self._args, 
+**self._kwargs)
+  File "C:\Users\Thinkpad X28
+0\Desktop\Sobri\hexstrike-ai\
+pegasus_server.py", line 
+4934, in _worker_thread
+    logger.info(f"\U0001f527 
+Process pool worker 
+{worker_id} started")
+  File "C:\Users\Thinkpad X28
+0\AppData\Local\Python\python
+core-3.14-64\Lib\threading.py
+", line 1044, in _bootstrap
+    self._bootstrap_inner()
+  File "C:\Users\Thinkpad X28
+0\AppData\Local\Python\python
+core-3.14-64\Lib\threading.py
+", line 1082, in 
+_bootstrap_inner
+    
+self._context.run(self.run)
+  File "C:\Users\Thinkpad X28
+0\AppData\Local\Python\python
+core-3.14-64\Lib\threading.py
+", line 1024, in run
+    
+self._target(*self._args, 
+**self._kwargs)
+  File "C:\Users\Thinkpad X28
+0\Desktop\Sobri\hexstrike-ai\
+pegasus_server.py", line 
+4934, in _worker_thread
+    logger.info(f"\U0001f527 
+Process pool worker 
+{worker_id} started")
+Message: '\U0001f527 Process 
+pool worker 0 started'
+Arguments: ()
+Message: '\U0001f527 Process 
+pool worker 1 started'
+Arguments: ()
+--- Logging error ---
+Traceback (most recent call 
+last):
+  File "C:\Users\Thinkpad X28
+0\AppData\Local\Python\python
+core-3.14-64\Lib\logging\__in
+it__.py", line 1154, in emit
+    stream.write(msg + 
+self.terminator)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^
+^^^^^^^^^^
+  File "C:\Users\Thinkpad X28
+0\AppData\Local\Python\python
+core-3.14-64\Lib\encodings\cp
+1252.py", line 19, in encode
+    return codecs.charmap_enc
+ode(input,self.errors,encodin
+g_table)[0]
+           ~~~~~~~~~~~~~~~~~~
+~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^
+UnicodeEncodeError: 
+'charmap' codec can't encode 
+character '\U0001f527' in 
+position 44: character maps 
+to <undefined>
+Call stack:
+--- Logging error ---
+  File "C:\Users\Thinkpad X28
+0\AppData\Local\Python\python
+core-3.14-64\Lib\threading.py
+", line 1044, in _bootstrap
+    self._bootstrap_inner()
+  File "C:\Users\Thinkpad X28
+0\AppData\Local\Python\python
+core-3.14-64\Lib\threading.py
+", line 1082, in 
+_bootstrap_inner
+    
+self._context.run(self.run)
+  File "C:\Users\Thinkpad X28
+0\AppData\Local\Python\python
+core-3.14-64\Lib\threading.py
+", line 1024, in run
+    
+self._target(*self._args, 
+**self._kwargs)
+  File "C:\Users\Thinkpad X28
+0\Desktop\Sobri\hexstrike-ai\
+pegasus_server.py", line 
+4934, in _worker_thread
+    logger.info(f"\U0001f527 
+Process pool worker 
+{worker_id} started")
+Message: '\U0001f527 Process 
+pool worker 1 started'
+Arguments: ()
+Traceback (most recent call 
+last):
+  File "C:\Users\Thinkpad X28
+0\AppData\Local\Python\python
+core-3.14-64\Lib\logging\__in
+it__.py", line 1154, in emit
+    stream.write(msg + 
+self.terminator)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^
+^^^^^^^^^^
+  File "C:\Users\Thinkpad X28
+0\AppData\Local\Python\python
+core-3.14-64\Lib\encodings\cp
+1252.py", line 19, in encode
+    return codecs.charmap_enc
+ode(input,self.errors,encodin
+g_table)[0]
+           ~~~~~~~~~~~~~~~~~~
+~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^
+UnicodeEncodeError: 
+'charmap' codec can't encode 
+character '\U0001f527' in 
+position 44: character maps 
+to <undefined>
+Call stack:
+  File "C:\Users\Thinkpad X28
+0\AppData\Local\Python\python
+core-3.14-64\Lib\threading.py
+", line 1044, in _bootstrap
+    self._bootstrap_inner()
+  File "C:\Users\Thinkpad X28
+0\AppData\Local\Python\python
+core-3.14-64\Lib\threading.py
+", line 1082, in 
+_bootstrap_inner
+    
+self._context.run(self.run)
+  File "C:\Users\Thinkpad X28
+0\AppData\Local\Python\python
+core-3.14-64\Lib\threading.py
+", line 1024, in run
+    
+self._target(*self._args, 
+**self._kwargs)
+  File "C:\Users\Thinkpad X28
+0\Desktop\Sobri\hexstrike-ai\
+pegasus_server.py", line 
+4934, in _worker_thread
+    logger.info(f"\U0001f527 
+Process pool worker 
+{worker_id} started")
+Message: '\U0001f527 Process 
+pool worker 2 started'
+Arguments: ()
+--- Logging error ---
+Traceback (most recent call 
+last):
+  File "C:\Users\Thinkpad X28
+0\AppData\Local\Python\python
+core-3.14-64\Lib\logging\__in
+it__.py", line 1154, in emit
+    stream.write(msg + 
+self.terminator)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^
+^^^^^^^^^^
+  File "C:\Users\Thinkpad X28
+0\AppData\Local\Python\python
+core-3.14-64\Lib\encodings\cp
+1252.py", line 19, in encode
+    return codecs.charmap_enc
+ode(input,self.errors,encodin
+g_table)[0]
+           ~~~~~~~~~~~~~~~~~~
+~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^
+UnicodeEncodeError: 
+'charmap' codec can't encode 
+character '\U0001f527' in 
+position 44: character maps 
+to <undefined>
+Call stack:
+--- Logging error ---
+  File "C:\Users\Thinkpad X28
+0\AppData\Local\Python\python
+core-3.14-64\Lib\threading.py
+", line 1044, in _bootstrap
+    self._bootstrap_inner()
+  File "C:\Users\Thinkpad X28
+0\AppData\Local\Python\python
+core-3.14-64\Lib\threading.py
+", line 1082, in 
+_bootstrap_inner
+    
+self._context.run(self.run)
+  File "C:\Users\Thinkpad X28
+0\AppData\Local\Python\python
+core-3.14-64\Lib\threading.py
+", line 1024, in run
+    
+self._target(*self._args, 
+**self._kwargs)
+  File "C:\Users\Thinkpad X28
+0\Desktop\Sobri\hexstrike-ai\
+pegasus_server.py", line 
+4934, in _worker_thread
+    logger.info(f"\U0001f527 
+Process pool worker 
+{worker_id} started")
+Traceback (most recent call 
+last):
+Message: '\U0001f527 Process 
+pool worker 2 started'
+Arguments: ()
+  File "C:\Users\Thinkpad X28
+0\AppData\Local\Python\python
+core-3.14-64\Lib\logging\__in
+it__.py", line 1154, in emit
+    stream.write(msg + 
+self.terminator)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^
+^^^^^^^^^^
+  File "C:\Users\Thinkpad X28
+0\AppData\Local\Python\python
+core-3.14-64\Lib\encodings\cp
+1252.py", line 19, in encode
+    return codecs.charmap_enc
+ode(input,self.errors,encodin
+g_table)[0]
+           ~~~~~~~~~~~~~~~~~~
+~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^
+UnicodeEncodeError: 
+'charmap' codec can't encode 
+character '\U0001f527' in 
+position 44: character maps 
+to <undefined>
+Call stack:
+  File "C:\Users\Thinkpad X28
+0\AppData\Local\Python\python
+core-3.14-64\Lib\threading.py
+", line 1044, in _bootstrap
+    self._bootstrap_inner()
+  File "C:\Users\Thinkpad X28
+0\AppData\Local\Python\python
+core-3.14-64\Lib\threading.py
+", line 1082, in 
+_bootstrap_inner
+    
+self._context.run(self.run)
+  File "C:\Users\Thinkpad X28
+0\AppData\Local\Python\python
+core-3.14-64\Lib\threading.py
+", line 1024, in run
+    
+self._target(*self._args, 
+**self._kwargs)
+  File "C:\Users\Thinkpad X28
+0\Desktop\Sobri\hexstrike-ai\
+pegasus_server.py", line 
+4934, in _worker_thread
+    logger.info(f"\U0001f527 
+Process pool worker 
+{worker_id} started")
+Message: '\U0001f527 Process 
+pool worker 3 started'
+Arguments: ()
+--- Logging error ---
